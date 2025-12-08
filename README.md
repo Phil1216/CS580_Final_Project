@@ -16,3 +16,5 @@ Code used to analyze convolutional layers in my fine-tuned models can be found i
 My final fine tuned models can be found in the `shuffle0_5_16`, `shuffle1_0_16`, `shuffle1_5_8`, and `shuffle2_0_8` files. The first two numbers indicate the size of the ShuffleNet (ie 0.5x, 1.0x, ect) while the second number indicates the number of epochs they trained for (note that each of them stopped early).
 
 Each file uses a compressed (zipped) format. Pytorch can load these files without as they are. No decompression is necessary.
+
+Weights for Resnet-152 (control model) were too big to store on Github. The file is available upon request.
